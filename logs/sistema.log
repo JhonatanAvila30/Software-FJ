@@ -1,0 +1,323 @@
+2026-12-04 01:18:49 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 01:18:49 | INFO | Prueba inicial del sistema.
+2026-12-04 01:18:49 | ERROR | Error en los datos del cliente: El numero de documento no es valido.
+Traceback (most recent call last):
+  File "c:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\probar_excepciones.py", line 21, in <module>
+    raise DatosInvalidosError(
+        "El numero de documento no es valido."
+    )
+excepciones.DatosInvalidosError: El numero de documento no es valido.
+2026-12-04 01:18:49 | ERROR | Intento de cliente duplicado: El cliente ya se encuentra registrado.
+Traceback (most recent call last):
+  File "c:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\probar_excepciones.py", line 35, in <module>
+    raise ClienteDuplicadoError(
+        "El cliente ya se encuentra registrado."
+    )
+excepciones.ClienteDuplicadoError: El cliente ya se encuentra registrado.
+2026-12-04 08:18:14 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 08:18:14 | INFO | Entidad creada: Software FJ con identificador E001.
+2026-12-04 08:18:14 | ERROR | Error al crear una entidad: El nombre de la entidad es obligatorio.
+excepciones.DatosInvalidosError: El nombre de la entidad es obligatorio.
+2026-12-04 08:22:20 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 08:22:20 | INFO | Entidad creada: Carlos Rodriguez con identificador CLI001.
+2026-12-04 08:22:20 | INFO | Cliente registrado: Carlos Rodriguez | Documento: 1234567890
+2026-12-04 08:22:20 | ERROR | Nombre de cliente vacio: El nombre del cliente es obligatorio.
+excepciones.DatosInvalidosError: El nombre del cliente es obligatorio.
+2026-12-04 08:22:20 | ERROR | Documento con formato incorrecto: El documento debe contener entre 5 y 15 digitos.
+excepciones.DatosInvalidosError: El documento debe contener entre 5 y 15 digitos.
+2026-12-04 08:22:20 | ERROR | Correo con formato incorrecto: El correo electronico no tiene un formato valido.
+excepciones.DatosInvalidosError: El correo electronico no tiene un formato valido.
+2026-12-04 08:22:20 | ERROR | Telefono con formato incorrecto: El telefono debe contener entre 7 y 15 digitos.
+excepciones.DatosInvalidosError: El telefono debe contener entre 7 y 15 digitos.
+2026-12-04 08:28:42 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 08:28:42 | INFO | Entidad creada: Sala de conferencias con identificador SER001.
+2026-12-04 08:28:42 | INFO | Servicio creado: Sala de conferencias | Tarifa: 50000.0
+2026-12-04 08:28:42 | INFO | Entidad creada: Proyector Epson con identificador SER002.
+2026-12-04 08:28:42 | INFO | Servicio creado: Proyector Epson | Tarifa: 30000.0
+2026-12-04 08:28:42 | INFO | Entidad creada: Asesoria de software con identificador SER003.
+2026-12-04 08:28:42 | INFO | Servicio creado: Asesoria de software | Tarifa: 80000.0
+2026-12-04 08:28:42 | INFO | Entidad creada: Sala temporal con identificador SER004.
+2026-12-04 08:28:42 | INFO | Servicio creado: Sala temporal | Tarifa: 40000.0
+2026-12-04 08:28:42 | ERROR | Servicio no disponible: El servicio Sala temporal no esta disponible.
+excepciones.ServicioNoDisponibleError: El servicio Sala temporal no esta disponible.
+2026-12-04 08:28:42 | ERROR | Duracion invalida: La duracion debe ser un numero positivo.
+excepciones.DatosInvalidosError: La duracion debe ser un numero positivo.
+2026-12-04 08:32:20 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 08:32:20 | INFO | Entidad creada: Carlos Rodriguez con identificador CLI010.
+2026-12-04 08:32:20 | INFO | Cliente registrado: Carlos Rodriguez | Documento: 1234567890
+2026-12-04 08:32:20 | INFO | Entidad creada: Sala de reuniones con identificador SER010.
+2026-12-04 08:32:20 | INFO | Servicio creado: Sala de reuniones | Tarifa: 50000.0
+2026-12-04 08:32:20 | INFO | Entidad creada: Proyector Epson con identificador SER011.
+2026-12-04 08:32:20 | INFO | Servicio creado: Proyector Epson | Tarifa: 30000.0
+2026-12-04 08:32:20 | INFO | Entidad creada: Asesoria de software con identificador SER012.
+2026-12-04 08:32:20 | INFO | Servicio creado: Asesoria de software | Tarifa: 80000.0
+2026-12-04 08:32:20 | INFO | Reserva creada: RES001 | Cliente: Carlos Rodriguez | Servicio: Sala de reuniones | Estado: Pendiente
+2026-12-04 08:32:20 | INFO | Reserva RES001 confirmada correctamente.
+2026-12-04 08:32:20 | INFO | Reserva RES001 cancelada correctamente.
+2026-12-04 08:32:20 | ERROR | Intento de confirmar reserva cancelada: No se puede confirmar una reserva cancelada.
+excepciones.OperacionNoPermitidaError: No se puede confirmar una reserva cancelada.
+2026-12-04 08:32:20 | INFO | Reserva creada: RES002 | Cliente: Carlos Rodriguez | Servicio: Proyector Epson | Estado: Pendiente
+2026-12-04 08:32:20 | INFO | Reserva creada: RES003 | Cliente: Carlos Rodriguez | Servicio: Asesoria de software | Estado: Pendiente
+2026-12-04 08:32:20 | ERROR | Duracion de reserva invalida: La duracion debe ser un numero positivo.
+excepciones.DatosInvalidosError: La duracion debe ser un numero positivo.
+2026-12-04 08:32:20 | INFO | Entidad creada: Sala ocupada con identificador SER013.
+2026-12-04 08:32:20 | INFO | Servicio creado: Sala ocupada | Tarifa: 40000.0
+2026-12-04 08:32:20 | ERROR | Servicio no disponible: El servicio Sala ocupada no esta disponible.
+excepciones.ServicioNoDisponibleError: El servicio Sala ocupada no esta disponible.
+2026-12-04 08:32:20 | ERROR | Intento de cancelar reserva cancelada: La reserva ya se encuentra cancelada.
+excepciones.OperacionNoPermitidaError: La reserva ya se encuentra cancelada.
+2026-12-04 20:37:19 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 20:37:19 | INFO | Gestor central de Software FJ inicializado.
+2026-12-04 20:37:19 | INFO | Entidad creada: Carlos Rodriguez con identificador CLI101.
+2026-12-04 20:37:19 | INFO | Cliente registrado: Carlos Rodriguez | Documento: 1234567890
+2026-12-04 20:37:19 | INFO | Cliente incorporado al gestor: Carlos Rodriguez.
+2026-12-04 20:37:19 | INFO | Entidad creada: Carlos Rodriguez con identificador CLI102.
+2026-12-04 20:37:19 | INFO | Cliente registrado: Carlos Rodriguez | Documento: 1234567890
+2026-12-04 20:37:19 | ERROR | Cliente duplicado: Ya existe un cliente registrado con ese documento.
+excepciones.ClienteDuplicadoError: Ya existe un cliente registrado con ese documento.
+2026-12-04 20:37:19 | INFO | Entidad creada: Sala principal con identificador SER101.
+2026-12-04 20:37:19 | INFO | Servicio creado: Sala principal | Tarifa: 50000.0
+2026-12-04 20:37:19 | INFO | Entidad creada: Proyector Epson con identificador SER102.
+2026-12-04 20:37:19 | INFO | Servicio creado: Proyector Epson | Tarifa: 30000.0
+2026-12-04 20:37:19 | INFO | Entidad creada: Asesoria tecnologica con identificador SER103.
+2026-12-04 20:37:19 | INFO | Servicio creado: Asesoria tecnologica | Tarifa: 80000.0
+2026-12-04 20:37:19 | INFO | Servicio incorporado al gestor: Sala principal.
+2026-12-04 20:37:19 | INFO | Servicio incorporado al gestor: Proyector Epson.
+2026-12-04 20:37:19 | INFO | Servicio incorporado al gestor: Asesoria tecnologica.
+2026-12-04 20:37:19 | INFO | Entidad creada: Otra sala con identificador SER101.
+2026-12-04 20:37:19 | INFO | Servicio creado: Otra sala | Tarifa: 40000.0
+2026-12-04 20:37:19 | ERROR | Servicio duplicado: Ya existe un servicio con ese identificador.
+excepciones.DatosInvalidosError: Ya existe un servicio con ese identificador.
+2026-12-04 20:37:19 | INFO | Reserva creada: RES101 | Cliente: Carlos Rodriguez | Servicio: Sala principal | Estado: Pendiente
+2026-12-04 20:37:19 | INFO | Reserva RES101 incorporada al gestor central.
+2026-12-04 20:37:19 | INFO | Finalizo el intento de creacion de la reserva RES101.
+2026-12-04 20:37:19 | ERROR | No fue posible crear la reserva: El servicio ya tiene una reserva en ese horario.
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 281, in crear_reserva
+    self._validar_conflicto_horario(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        servicio,
+        ^^^^^^^^^
+        fecha,
+        ^^^^^^
+        duracion
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 219, in _validar_conflicto_horario
+    raise ReservaInvalidaError(
+    ...<2 lines>...
+    )
+excepciones.ReservaInvalidaError: El servicio ya tiene una reserva en ese horario.
+2026-12-04 20:37:19 | INFO | Finalizo el intento de creacion de la reserva RES102.
+2026-12-04 20:37:19 | INFO | Reserva RES101 confirmada correctamente.
+2026-12-04 20:37:19 | INFO | Gestor: reserva RES101 confirmada.
+2026-12-04 20:37:19 | INFO | Reserva RES101 cancelada correctamente.
+2026-12-04 20:37:19 | INFO | Gestor: reserva RES101 cancelada.
+2026-12-04 20:37:19 | INFO | Reserva creada: RES102 | Cliente: Carlos Rodriguez | Servicio: Sala principal | Estado: Pendiente
+2026-12-04 20:37:19 | INFO | Reserva RES102 incorporada al gestor central.
+2026-12-04 20:37:19 | INFO | Finalizo el intento de creacion de la reserva RES102.
+2026-12-04 20:37:19 | ERROR | No fue posible crear la reserva: No se puede crear la reserva porque el cliente no esta registrado.
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 257, in crear_reserva
+    cliente = self.buscar_cliente(documento_cliente)
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 132, in buscar_cliente
+    raise DatosInvalidosError(
+        "No se encontro un cliente con ese documento."
+    )
+excepciones.DatosInvalidosError: No se encontro un cliente con ese documento.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 260, in crear_reserva
+    raise ReservaInvalidaError(
+    ...<2 lines>...
+    ) from error
+excepciones.ReservaInvalidaError: No se puede crear la reserva porque el cliente no esta registrado.
+2026-12-04 20:37:19 | INFO | Finalizo el intento de creacion de la reserva RES103.
+2026-12-04 20:37:19 | INFO | Entidad creada: Sala ocupada con identificador SER104.
+2026-12-04 20:37:19 | INFO | Servicio creado: Sala ocupada | Tarifa: 40000.0
+2026-12-04 20:37:19 | INFO | Servicio incorporado al gestor: Sala ocupada.
+2026-12-04 20:37:19 | ERROR | Servicio no disponible: El servicio Sala ocupada no esta disponible.
+excepciones.ServicioNoDisponibleError: El servicio Sala ocupada no esta disponible.
+2026-12-04 20:37:19 | ERROR | No fue posible crear la reserva: El servicio Sala ocupada no esta disponible.
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 278, in crear_reserva
+    servicio.verificar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\servicios.py", line 100, in verificar_disponibilidad
+    raise error
+excepciones.ServicioNoDisponibleError: El servicio Sala ocupada no esta disponible.
+2026-12-04 20:37:19 | INFO | Finalizo el intento de creacion de la reserva RES104.
+2026-12-04 20:37:19 | ERROR | Intento de cancelar reserva cancelada: La reserva ya se encuentra cancelada.
+excepciones.OperacionNoPermitidaError: La reserva ya se encuentra cancelada.
+2026-12-04 20:43:28 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 20:43:28 | INFO | Gestor central de Software FJ inicializado.
+2026-12-04 20:44:59 | ERROR | Correo con formato incorrecto: El correo electronico no tiene un formato valido.
+excepciones.DatosInvalidosError: El correo electronico no tiene un formato valido.
+2026-12-04 20:45:37 | INFO | Entidad creada: 1 con identificador 1.
+2026-12-04 20:45:37 | INFO | Servicio creado: 1 | Tarifa: 1.0
+2026-12-04 20:45:37 | INFO | Servicio incorporado al gestor: 1.
+2026-12-04 20:48:00 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 20:48:00 | INFO | Gestor central de Software FJ inicializado.
+2026-12-04 20:48:51 | INFO | Entidad creada: Juan Perez con identificador CL001.
+2026-12-04 20:48:51 | INFO | Cliente registrado: Juan Perez | Documento: 1234567890
+2026-12-04 20:48:51 | INFO | Cliente incorporado al gestor: Juan Perez.
+2026-12-04 20:50:37 | ERROR | Nombre con caracteres invalidos: El nombre contiene caracteres no permitidos.
+excepciones.DatosInvalidosError: El nombre contiene caracteres no permitidos.
+2026-12-04 21:00:31 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 21:00:31 | INFO | Gestor central de Software FJ inicializado.
+2026-12-04 21:04:43 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 21:04:43 | INFO | Gestor central de Software FJ inicializado.
+2026-12-04 21:10:18 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 21:10:18 | INFO | Gestor central de Software FJ inicializado.
+2026-12-04 21:11:02 | INFO | Entidad creada: JUAN con identificador 5156156145.
+2026-12-04 21:11:02 | INFO | Cliente registrado: JUAN | Documento: 12189465
+2026-12-04 21:11:02 | INFO | Cliente incorporado al gestor: JUAN.
+2026-12-04 21:14:05 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 21:14:05 | INFO | Gestor central de Software FJ inicializado.
+2026-12-04 21:14:48 | INFO | Entidad creada: JUAN PEREZ con identificador CLI001.
+2026-12-04 21:14:48 | INFO | Cliente registrado: JUAN PEREZ | Documento: 123456789
+2026-12-04 21:14:48 | INFO | Cliente incorporado al gestor: JUAN PEREZ.
+2026-12-04 21:15:45 | INFO | Entidad creada: SALA DE R con identificador SER215.
+2026-12-04 21:15:45 | INFO | Servicio creado: SALA DE R | Tarifa: 50000.0
+2026-12-04 21:15:45 | INFO | Servicio incorporado al gestor: SALA DE R.
+2026-12-04 21:16:25 | INFO | Entidad creada: PROYECTOR con identificador SER002.
+2026-12-04 21:16:25 | INFO | Servicio creado: PROYECTOR | Tarifa: 30000.0
+2026-12-04 21:16:25 | INFO | Servicio incorporado al gestor: PROYECTOR.
+2026-12-04 21:17:03 | INFO | Entidad creada: ASESORIA con identificador SER003.
+2026-12-04 21:17:03 | INFO | Servicio creado: ASESORIA | Tarifa: 80000.0
+2026-12-04 21:17:03 | INFO | Servicio incorporado al gestor: ASESORIA.
+2026-12-04 21:20:45 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-04 21:20:45 | INFO | Gestor central de Software FJ inicializado.
+2026-12-05 08:16:57 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-05 08:16:57 | INFO | Gestor central de Software FJ inicializado.
+2026-12-05 08:36:02 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-05 08:36:02 | INFO | Entidad creada: Sala de conferencias con identificador SER001.
+2026-12-05 08:36:02 | INFO | Servicio creado: Sala de conferencias | Tarifa: 50000.0
+2026-12-05 08:36:02 | INFO | Entidad creada: Proyector Epson con identificador SER002.
+2026-12-05 08:36:02 | INFO | Servicio creado: Proyector Epson | Tarifa: 30000.0
+2026-12-05 08:36:02 | INFO | Entidad creada: Asesoria de software con identificador SER003.
+2026-12-05 08:36:02 | INFO | Servicio creado: Asesoria de software | Tarifa: 80000.0
+2026-12-05 08:36:02 | INFO | Entidad creada: Sala temporal con identificador SER004.
+2026-12-05 08:36:02 | INFO | Servicio creado: Sala temporal | Tarifa: 40000.0
+2026-12-05 08:36:02 | ERROR | Servicio no disponible: El servicio Sala temporal no esta disponible.
+excepciones.ServicioNoDisponibleError: El servicio Sala temporal no esta disponible.
+2026-12-05 08:36:02 | ERROR | Duracion invalida: La duracion debe ser un numero positivo.
+excepciones.DatosInvalidosError: La duracion debe ser un numero positivo.
+2026-12-05 08:37:34 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-05 08:37:34 | INFO | Entidad creada: Carlos Rodriguez con identificador CLI010.
+2026-12-05 08:37:34 | INFO | Cliente registrado: Carlos Rodriguez | Documento: 1234567890
+2026-12-05 08:37:34 | INFO | Entidad creada: Sala de reuniones con identificador SER010.
+2026-12-05 08:37:34 | INFO | Servicio creado: Sala de reuniones | Tarifa: 50000.0
+2026-12-05 08:37:34 | INFO | Entidad creada: Proyector Epson con identificador SER011.
+2026-12-05 08:37:34 | INFO | Servicio creado: Proyector Epson | Tarifa: 30000.0
+2026-12-05 08:37:34 | INFO | Entidad creada: Asesoria de software con identificador SER012.
+2026-12-05 08:37:34 | INFO | Servicio creado: Asesoria de software | Tarifa: 80000.0
+2026-12-05 08:37:34 | INFO | Reserva creada: RES001 | Cliente: Carlos Rodriguez | Servicio: Sala de reuniones | Estado: Pendiente
+2026-12-05 08:37:34 | INFO | Reserva RES001 confirmada correctamente.
+2026-12-05 08:37:34 | INFO | Reserva RES001 cancelada correctamente.
+2026-12-05 08:37:34 | ERROR | Intento de confirmar reserva cancelada: No se puede confirmar una reserva cancelada.
+excepciones.OperacionNoPermitidaError: No se puede confirmar una reserva cancelada.
+2026-12-05 08:37:34 | INFO | Reserva creada: RES002 | Cliente: Carlos Rodriguez | Servicio: Proyector Epson | Estado: Pendiente
+2026-12-05 08:37:34 | INFO | Reserva creada: RES003 | Cliente: Carlos Rodriguez | Servicio: Asesoria de software | Estado: Pendiente
+2026-12-05 08:37:34 | ERROR | Duracion de reserva invalida: La duracion debe ser un numero positivo.
+excepciones.DatosInvalidosError: La duracion debe ser un numero positivo.
+2026-12-05 08:37:34 | INFO | Entidad creada: Sala ocupada con identificador SER013.
+2026-12-05 08:37:34 | INFO | Servicio creado: Sala ocupada | Tarifa: 40000.0
+2026-12-05 08:37:34 | ERROR | Servicio no disponible: El servicio Sala ocupada no esta disponible.
+excepciones.ServicioNoDisponibleError: El servicio Sala ocupada no esta disponible.
+2026-12-05 08:37:34 | ERROR | Intento de cancelar reserva cancelada: La reserva ya se encuentra cancelada.
+excepciones.OperacionNoPermitidaError: La reserva ya se encuentra cancelada.
+2026-12-05 08:39:03 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-05 08:39:03 | INFO | Gestor central de Software FJ inicializado.
+2026-12-05 08:39:03 | INFO | Entidad creada: Carlos Rodriguez con identificador CLI101.
+2026-12-05 08:39:03 | INFO | Cliente registrado: Carlos Rodriguez | Documento: 1234567890
+2026-12-05 08:39:03 | INFO | Cliente incorporado al gestor: Carlos Rodriguez.
+2026-12-05 08:39:03 | INFO | Entidad creada: Carlos Rodriguez con identificador CLI102.
+2026-12-05 08:39:03 | INFO | Cliente registrado: Carlos Rodriguez | Documento: 1234567890
+2026-12-05 08:39:03 | ERROR | Cliente duplicado: Ya existe un cliente registrado con ese documento.
+excepciones.ClienteDuplicadoError: Ya existe un cliente registrado con ese documento.
+2026-12-05 08:39:03 | INFO | Entidad creada: Sala principal con identificador SER101.
+2026-12-05 08:39:03 | INFO | Servicio creado: Sala principal | Tarifa: 50000.0
+2026-12-05 08:39:03 | INFO | Entidad creada: Proyector Epson con identificador SER102.
+2026-12-05 08:39:03 | INFO | Servicio creado: Proyector Epson | Tarifa: 30000.0
+2026-12-05 08:39:03 | INFO | Entidad creada: Asesoria tecnologica con identificador SER103.
+2026-12-05 08:39:03 | INFO | Servicio creado: Asesoria tecnologica | Tarifa: 80000.0
+2026-12-05 08:39:03 | INFO | Servicio incorporado al gestor: Sala principal.
+2026-12-05 08:39:03 | INFO | Servicio incorporado al gestor: Proyector Epson.
+2026-12-05 08:39:03 | INFO | Servicio incorporado al gestor: Asesoria tecnologica.
+2026-12-05 08:39:03 | INFO | Entidad creada: Otra sala con identificador SER101.
+2026-12-05 08:39:03 | INFO | Servicio creado: Otra sala | Tarifa: 40000.0
+2026-12-05 08:39:03 | ERROR | Servicio duplicado: Ya existe un servicio con ese identificador.
+excepciones.DatosInvalidosError: Ya existe un servicio con ese identificador.
+2026-12-05 08:39:03 | INFO | Reserva creada: RES101 | Cliente: Carlos Rodriguez | Servicio: Sala principal | Estado: Pendiente
+2026-12-05 08:39:03 | INFO | Reserva RES101 incorporada al gestor central.
+2026-12-05 08:39:03 | INFO | Finalizo el intento de creacion de la reserva RES101.
+2026-12-05 08:39:03 | ERROR | No fue posible crear la reserva: El servicio ya tiene una reserva en ese horario.
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 281, in crear_reserva
+    self._validar_conflicto_horario(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        servicio,
+        ^^^^^^^^^
+        fecha,
+        ^^^^^^
+        duracion
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 219, in _validar_conflicto_horario
+    raise ReservaInvalidaError(
+    ...<2 lines>...
+    )
+excepciones.ReservaInvalidaError: El servicio ya tiene una reserva en ese horario.
+2026-12-05 08:39:03 | INFO | Finalizo el intento de creacion de la reserva RES102.
+2026-12-05 08:39:03 | INFO | Reserva RES101 confirmada correctamente.
+2026-12-05 08:39:03 | INFO | Gestor: reserva RES101 confirmada.
+2026-12-05 08:39:03 | INFO | Reserva RES101 cancelada correctamente.
+2026-12-05 08:39:03 | INFO | Gestor: reserva RES101 cancelada.
+2026-12-05 08:39:03 | INFO | Reserva creada: RES102 | Cliente: Carlos Rodriguez | Servicio: Sala principal | Estado: Pendiente
+2026-12-05 08:39:03 | INFO | Reserva RES102 incorporada al gestor central.
+2026-12-05 08:39:03 | INFO | Finalizo el intento de creacion de la reserva RES102.
+2026-12-05 08:39:03 | ERROR | No fue posible crear la reserva: No se puede crear la reserva porque el cliente no esta registrado.
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 257, in crear_reserva
+    cliente = self.buscar_cliente(documento_cliente)
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 132, in buscar_cliente
+    raise DatosInvalidosError(
+        "No se encontro un cliente con ese documento."
+    )
+excepciones.DatosInvalidosError: No se encontro un cliente con ese documento.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 260, in crear_reserva
+    raise ReservaInvalidaError(
+    ...<2 lines>...
+    ) from error
+excepciones.ReservaInvalidaError: No se puede crear la reserva porque el cliente no esta registrado.
+2026-12-05 08:39:03 | INFO | Finalizo el intento de creacion de la reserva RES103.
+2026-12-05 08:39:03 | INFO | Entidad creada: Sala ocupada con identificador SER104.
+2026-12-05 08:39:03 | INFO | Servicio creado: Sala ocupada | Tarifa: 40000.0
+2026-12-05 08:39:03 | INFO | Servicio incorporado al gestor: Sala ocupada.
+2026-12-05 08:39:03 | ERROR | Servicio no disponible: El servicio Sala ocupada no esta disponible.
+excepciones.ServicioNoDisponibleError: El servicio Sala ocupada no esta disponible.
+2026-12-05 08:39:03 | ERROR | No fue posible crear la reserva: El servicio Sala ocupada no esta disponible.
+Traceback (most recent call last):
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\gestor_sistema.py", line 278, in crear_reserva
+    servicio.verificar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\jhona\Documents\Ingenieria de Sistemas UNAD\3 Semestre\PROGRAMACION\Fase 4\Software_FJ\servicios.py", line 100, in verificar_disponibilidad
+    raise error
+excepciones.ServicioNoDisponibleError: El servicio Sala ocupada no esta disponible.
+2026-12-05 08:39:03 | INFO | Finalizo el intento de creacion de la reserva RES104.
+2026-12-05 08:39:03 | ERROR | Intento de cancelar reserva cancelada: La reserva ya se encuentra cancelada.
+excepciones.OperacionNoPermitidaError: La reserva ya se encuentra cancelada.
+2026-12-05 08:40:50 | INFO | Modulo de excepciones de Software FJ inicializado.
+2026-12-05 08:40:50 | INFO | Gestor central de Software FJ inicializado.
+2026-12-05 08:42:33 | INFO | Entidad creada: camilo sanchez con identificador ck615.
+2026-12-05 08:42:33 | INFO | Cliente registrado: camilo sanchez | Documento: 894561651
+2026-12-05 08:42:33 | INFO | Cliente incorporado al gestor: camilo sanchez.
